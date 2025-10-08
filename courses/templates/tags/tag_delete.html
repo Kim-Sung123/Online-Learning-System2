@@ -1,0 +1,7 @@
+<h2>Delete tag</h2>
+<p>Are you sure you want to delete "{{ tag.name }}"?</p>
+<form method="post">
+  {% csrf_token %}
+  <button type="submit">Confirm</button>
+  <a href="{% url 'tag_list' %}">Cancel</a>
+</form>
